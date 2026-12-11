@@ -25,7 +25,7 @@ An implementation of View Pager with Fragments and Admob Banner Ad in Android St
 &nbsp;
 
 ### SDK Info : 
-Min SDK : 23 | Target SDK : 37 | Gradle : 9.6.0 | Kotlin | Jetpack Compose
+Min SDK : 24 | Target SDK : 37 | Gradle : 9.6.0 | Kotlin | Jetpack Compose
 
 
 
@@ -33,7 +33,8 @@ Min SDK : 23 | Target SDK : 37 | Gradle : 9.6.0 | Kotlin | Jetpack Compose
 
 
 ### Android Studio Version : 
-Android Studio Quail 4 | 2026.1.4 Patch 1
+Android Studio Rabbit 3 | 2026.2.3
+
 
 
 
